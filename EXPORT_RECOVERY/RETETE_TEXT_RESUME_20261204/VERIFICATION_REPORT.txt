@@ -1,0 +1,27 @@
+RETETE TEXT EXPORT — PARTIAL VERIFICATION REPORT
+Date: 2026-12-04
+Requested destination: 
+C:\Users\BicajanM\Downloads\RETETE
+Live project inventory: 135 unique conversation URLs; list expanded and scrolled to its oldest entry, with additional end checks; pinned conversation included.
+Combined preserved inventory: 136. Original numbering 001–135 retained; newly discovered Resume transcript export appended as 136.
+002 Download Project Chats is absent from the current live project list; its preserved URL has not yet been read in this resume.
+Initial destination: HTML-only 003–006; Markdown 007–052. Existing files were not considered complete merely because present.
+053 recovered Markdown copied unchanged using File Explorer. Source/destination SHA-256: b52c052fa75c78e505669e2cf206aba195bd53d4a04f6fb1f0189b64e67eaf0e.
+054: 10 messages; first and last available messages and ordered intervening messages checked live. Raw message copies reordered by captured sequence without rewriting message wording.
+055: 2 messages; first/last and overlapping portions of the single long assistant response checked live; copied text includes its original links.
+056: 2 messages; first/last available messages checked live; entire native message copies saved.
+054–056: saved as UTF-8 text through Notepad++; disk files checked non-empty, message separator counts checked, and last captured messages found at file end.
+50 numbered plain-text transcripts packaged: 007–056. Existing 47 Markdown files require further live completeness verification.
+4 conversations have HTML only (003–006); these require plain-text exports and live completeness checks. Original HTML and asset directories remain untouched and are excluded from this ZIP.
+82 inventory entries have no plain-text transcript yet (001, 002, 057–136).
+Attachment binaries were not exported. For 007–053, attachment and unreadable-message coverage is inherited from existing files and remains unverified. No attachment binaries were observed in 054–056.
+No chats, submitted messages or sharing settings were changed.
+No complete-coverage claim is made. Readable prior history, older lazy-loaded messages and attachments remain unchecked for all entries except 054–056.
+Next conversation: 057 — 
+Mazare cu carnati reteta
+Next URL: 
+https://chatgpt.com/g/g-p-691817bf682c8191b169e24852490b2c/c/6a0f5f56-4f18-83eb-96d8-e45227aa2800
+Stopping reason: computer-control tool stopped the turn on browser URL confidence/security grounds.
+Exact observed error: 
+Computer Use has been stopped for this turn because it could not determine the current browser URL on Windows with enough confidence to enforce policy. Stop your work and send a final message noting why Computer Use ended.
+The updated index, report, checkpoint and ZIP were created locally in the project recovery folder after computer control stopped. They have not been copied to Downloads\RETETE because UI control was unavailable.
